@@ -1,0 +1,27 @@
+{
+  "name": "OmniLife - Produktivitas & Kalender Nusantara",
+  "short_name": "OmniLife",
+  "description": "Aplikasi web produktivitas dan kalender nusantara terpadu untuk mengelola habit, to-do list, catatan, goals, serta penanggalan jawa dan hijriah.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F6F4FA",
+  "theme_color": "#8B5CF6",
+  "lang": "id-ID",
+  "categories": ["productivity", "lifestyle", "utilities"],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
